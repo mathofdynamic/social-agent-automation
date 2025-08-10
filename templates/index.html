@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Social Agent</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-content">
+        <div class="logo"><i class="fas fa-bolt"></i><h1>Social Agent</h1></div>
+        <div class="header-controls">
+          <div class="connection-status" id="connectionStatus"><i class="fas fa-circle"></i><span>Connecting...</span></div>
+          <div class="status-indicator" id="statusIndicator"><span id="statusText">Ready</span></div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <div class="grid">
+        <div class="left-column">
+          <div class="card">
+            <div class="card-header"><i class="fas fa-sliders"></i><h2>Task Planning</h2></div>
+            <div class="card-content">
+              <form id="taskForm" class="task-form">
+                <div class="form-group">
+                  <label for="promptInput"><i class="fas fa-comment"></i>Task Prompt</label>
+                  <textarea id="promptInput" name="prompt" placeholder="Describe what you want the agent to do..."></textarea>
+                </div>
+
+                <div class="form-group">
+                  <label><i class="fas fa-layer-group"></i>Target Platforms</label>
+                  <div class="platform-selector">
+                    <label class="platform-option"><input type="checkbox" class="platform-checkbox" value="twitter" /><i class="fab fa-twitter"></i><span>Twitter</span></label>
+                    <label class="platform-option"><input type="checkbox" class="platform-checkbox" value="linkedin" /><i class="fab fa-linkedin"></i><span>LinkedIn</span></label>
+                    <label class="platform-option"><input type="checkbox" class="platform-checkbox" value="reddit" /><i class="fab fa-reddit"></i><span>Reddit</span></label>
+                    <label class="platform-option"><input type="checkbox" class="platform-checkbox" value="discord" /><i class="fab fa-discord"></i><span>Discord</span></label>
+                    <label class="platform-option"><input type="checkbox" class="platform-checkbox" value="telegram" /><i class="fab fa-telegram"></i><span>Telegram</span></label>
+                    <div class="selected-platforms">Selected: <span id="selectedPlatforms">None selected</span></div>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label><i class="fas fa-cookie-bite"></i>Authentication Cookies</label>
+                  <input type="file" id="cookieFile" accept=".json,.txt" class="file-input" />
+                  <small style="color:#9ca3af">Upload cookies JSON file for authentication</small>
+                </div>
+
+                <button type="submit" class="btn btn-primary"><i class="fas fa-magic"></i>Generate Tasks</button>
+              </form>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header"><i class="fas fa-shield-alt"></i><h2>Behavioral Rules</h2><button id="addRuleBtn" class="btn btn-secondary btn-sm"><i class="fas fa-plus"></i>Add Rule</button></div>
+            <div class="card-content">
+              <div id="rulesList" class="rules-list"></div>
+              <button id="saveRulesBtn" class="btn btn-secondary" style="margin-top:10px"><i class="fas fa-save"></i>Save Rules</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="right-column">
+          <div id="taskListSection" class="card" style="display:none;">
+            <div class="card-header"><i class="fas fa-list-check"></i><h2>Generated Tasks</h2>
+              <div class="task-actions">
+                <button id="confirmTasksBtn" class="btn btn-success btn-sm"><i class="fas fa-check"></i>Confirm</button>
+                <button id="editTasksBtn" class="btn btn-secondary btn-sm"><i class="fas fa-pen"></i>Edit</button>
+              </div>
+            </div>
+            <div class="card-content">
+              <div id="taskListStats" class="task-stats"></div>
+              <div id="taskList" class="task-list"></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header"><i class="fas fa-gauge-high"></i><h2>Execution Controls</h2></div>
+            <div class="card-content">
+              <div class="execution-status">
+                <div class="progress-container"><div class="progress-bar" id="progressBar" style="width:0%">0%</div></div>
+                <div class="current-task"><strong>Current Task:</strong> <span id="currentTask">None</span></div>
+              </div>
+              <div class="control-buttons" style="display:flex; gap:10px; margin-top:12px; flex-wrap:wrap;">
+                <button id="startBtn" class="btn btn-success"><i class="fas fa-play"></i>Start</button>
+                <button id="pauseBtn" class="btn btn-warning" disabled><i class="fas fa-pause"></i>Pause</button>
+                <button id="resumeBtn" class="btn btn-info" disabled><i class="fas fa-play"></i>Resume</button>
+                <button id="stopBtn" class="btn btn-danger" disabled><i class="fas fa-stop"></i>Stop</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header"><i class="fas fa-terminal"></i><h2>Live Logs</h2><button id="clearLogsBtn" class="btn btn-secondary btn-sm"><i class="fas fa-trash"></i>Clear</button></div>
+            <div class="card-content"><div id="logContainer" class="log-container"></div></div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div id="loadingIndicator" class="loading-overlay" style="display:none;">
+    <div class="loading-spinner"><i class="fas fa-spinner fa-spin"></i><span>Processing...</span></div>
+  </div>
+
+  <script src="/static/js/dashboard.js?v=1.0.5"></script>
+</body>
+</html>

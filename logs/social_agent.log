@@ -1,0 +1,441 @@
+2025-08-09 19:16:51 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-09 19:20:55 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-09 19:25:55 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-09 19:27:17 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-09 19:27:18 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-09 19:31:44 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-09 19:37:21 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-09 19:37:30 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-09 19:37:30 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-09 19:37:42 | INFO     | app.core.browser:load_cookies:63 - Loaded 11 cookies
+2025-08-09 19:37:58 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: like 3 posts form my feed....
+2025-08-09 19:37:58 | INFO     | app.services.task_planner:create_task_list:55 - Created task list with 2 tasks
+2025-08-09 19:37:58 | INFO     | app.services.logger:log_task_creation:40 - Task list created: 07e34cbf-70ec-4760-b8fb-a734ec80c971 with 2 tasks from prompt: like 3 posts form my feed....
+2025-08-09 19:40:54 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-09 19:41:59 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-09 19:43:07 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: like 3 posts form my feed....
+2025-08-09 19:43:07 | INFO     | app.services.task_planner:create_task_list:55 - Created task list with 2 tasks
+2025-08-09 19:43:07 | INFO     | app.services.logger:log_task_creation:40 - Task list created: 27643f65-85dc-429b-a71e-843ed3c7743e with 2 tasks from prompt: like 3 posts form my feed....
+2025-08-09 19:43:53 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:04:19 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:04:56 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:04:56 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:05:01 | INFO     | app.core.browser:load_cookies:63 - Loaded 11 cookies
+2025-08-10 09:05:03 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: like 3 posts form my feed....
+2025-08-10 09:05:03 | INFO     | app.services.task_planner:apply_rules_to_tasks:103 - Applying 5 rules to 1 tasks
+2025-08-10 09:05:03 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 09:05:03 | INFO     | app.services.logger:log_task_creation:40 - Task list created: b596260a-e10b-4005-93c3-cce35848c9c1 with 1 tasks from prompt: like 3 posts form my feed....
+2025-08-10 09:05:07 | INFO     | app.services.task_planner:confirm_task_list:79 - Task list b596260a-e10b-4005-93c3-cce35848c9c1 confirmed
+2025-08-10 09:06:57 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:08:31 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:08:32 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:08:33 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:08:37 | INFO     | app.core.browser:load_cookies:63 - Loaded 11 cookies
+2025-08-10 09:08:38 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: like 3 posts form my feed....
+2025-08-10 09:08:38 | INFO     | app.services.task_planner:apply_rules_to_tasks:103 - Applying 5 rules to 1 tasks
+2025-08-10 09:08:38 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 09:08:38 | INFO     | app.services.logger:log_task_creation:40 - Task list created: 1527ae35-f309-4903-92ad-ac011d6c45da with 1 tasks from prompt: like 3 posts form my feed....
+2025-08-10 09:08:42 | INFO     | app.services.task_planner:confirm_task_list:79 - Task list 1527ae35-f309-4903-92ad-ac011d6c45da confirmed
+2025-08-10 09:11:01 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:12:01 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:12:26 | INFO     | app.core.browser:load_cookies:63 - Loaded 11 cookies
+2025-08-10 09:12:28 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: like 3 posts in my X feed ....
+2025-08-10 09:12:28 | INFO     | app.services.task_planner:apply_rules_to_tasks:103 - Applying 5 rules to 1 tasks
+2025-08-10 09:12:28 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 09:12:28 | INFO     | app.services.logger:log_task_creation:40 - Task list created: a6fe888e-3d68-4cbb-96eb-7f7d903f00e3 with 1 tasks from prompt: like 3 posts in my X feed ....
+2025-08-10 09:12:34 | INFO     | app.services.task_planner:confirm_task_list:79 - Task list a6fe888e-3d68-4cbb-96eb-7f7d903f00e3 confirmed
+2025-08-10 09:13:33 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:13:33 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:13:40 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: hello...
+2025-08-10 09:13:40 | INFO     | app.services.task_planner:apply_rules_to_tasks:103 - Applying 5 rules to 1 tasks
+2025-08-10 09:13:40 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 09:13:40 | INFO     | app.services.logger:log_task_creation:40 - Task list created: 81c8e037-4366-42b4-b61d-d385311f9f1b with 1 tasks from prompt: hello...
+2025-08-10 09:13:48 | INFO     | app.services.task_planner:confirm_task_list:79 - Task list 81c8e037-4366-42b4-b61d-d385311f9f1b confirmed
+2025-08-10 09:13:55 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:19:50 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:19:57 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:19:57 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:20:01 | INFO     | app.core.browser:load_cookies:63 - Loaded 11 cookies
+2025-08-10 09:20:02 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: Like 3 posts from my feed...
+2025-08-10 09:20:02 | INFO     | app.services.task_planner:apply_rules_to_tasks:103 - Applying 5 rules to 1 tasks
+2025-08-10 09:20:02 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 09:20:02 | INFO     | app.services.logger:log_task_creation:40 - Task list created: 66914e60-09b5-4caa-91c8-7b98f677468b with 1 tasks from prompt: Like 3 posts from my feed...
+2025-08-10 09:20:03 | INFO     | app.services.task_planner:confirm_task_list:79 - Task list 66914e60-09b5-4caa-91c8-7b98f677468b confirmed
+2025-08-10 09:20:14 | INFO     | app.services.task_planner:confirm_task_list:79 - Task list 66914e60-09b5-4caa-91c8-7b98f677468b confirmed
+2025-08-10 09:20:51 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:24:11 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:24:31 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:24:32 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:24:42 | INFO     | app.core.browser:load_cookies:63 - Loaded 11 cookies
+2025-08-10 09:24:45 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: Like 3 posts from my feed...
+2025-08-10 09:24:45 | INFO     | app.services.task_planner:apply_rules_to_tasks:103 - Applying 5 rules to 1 tasks
+2025-08-10 09:24:45 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 09:24:45 | INFO     | app.services.logger:log_task_creation:40 - Task list created: f4640390-197e-45a2-9e6f-2e896845e05c with 1 tasks from prompt: Like 3 posts from my feed...
+2025-08-10 09:24:56 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: Like 3 posts from my feed...
+2025-08-10 09:24:56 | INFO     | app.services.task_planner:apply_rules_to_tasks:103 - Applying 5 rules to 1 tasks
+2025-08-10 09:24:56 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 09:24:56 | INFO     | app.services.logger:log_task_creation:40 - Task list created: fd043de7-44bd-4950-8f1d-e5d1f1f5d5dd with 1 tasks from prompt: Like 3 posts from my feed...
+2025-08-10 09:24:59 | INFO     | app.services.task_planner:confirm_task_list:79 - Task list fd043de7-44bd-4950-8f1d-e5d1f1f5d5dd confirmed
+2025-08-10 09:30:12 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:30:25 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:30:26 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:30:27 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:30:35 | INFO     | app.core.browser:load_cookies:63 - Loaded 11 cookies
+2025-08-10 09:30:38 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: Like 3 posts from my feed...
+2025-08-10 09:30:38 | INFO     | app.services.task_planner:apply_rules_to_tasks:103 - Applying 5 rules to 1 tasks
+2025-08-10 09:30:38 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 09:30:38 | INFO     | app.services.logger:log_task_creation:40 - Task list created: bd6ca3d6-6fd4-4aea-a103-09bb274cb65c with 1 tasks from prompt: Like 3 posts from my feed...
+2025-08-10 09:30:43 | INFO     | app.services.task_planner:confirm_task_list:79 - Task list bd6ca3d6-6fd4-4aea-a103-09bb274cb65c confirmed
+2025-08-10 09:32:35 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:32:51 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:33:01 | INFO     | app.core.browser:load_cookies:63 - Loaded 11 cookies
+2025-08-10 09:33:04 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: Like 3 posts from my feed...
+2025-08-10 09:33:04 | INFO     | app.services.task_planner:apply_rules_to_tasks:103 - Applying 5 rules to 1 tasks
+2025-08-10 09:33:04 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 09:33:04 | INFO     | app.services.logger:log_task_creation:40 - Task list created: ea006314-5a63-4443-b70f-a6a194e9b99d with 1 tasks from prompt: Like 3 posts from my feed...
+2025-08-10 09:33:07 | INFO     | app.services.task_planner:confirm_task_list:79 - Task list ea006314-5a63-4443-b70f-a6a194e9b99d confirmed
+2025-08-10 09:34:03 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:36:14 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:37:20 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:37:21 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:37:33 | INFO     | app.core.browser:load_cookies:63 - Loaded 11 cookies
+2025-08-10 09:37:34 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: Like 3 posts from my feed...
+2025-08-10 09:37:34 | INFO     | app.services.task_planner:apply_rules_to_tasks:103 - Applying 5 rules to 1 tasks
+2025-08-10 09:37:34 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 09:37:34 | INFO     | app.services.logger:log_task_creation:40 - Task list created: 5ad88de5-17ee-40f3-9ad7-56f1a6cfb0ac with 1 tasks from prompt: Like 3 posts from my feed...
+2025-08-10 09:37:37 | INFO     | app.services.task_planner:confirm_task_list:79 - Task list 5ad88de5-17ee-40f3-9ad7-56f1a6cfb0ac confirmed
+2025-08-10 09:38:37 | INFO     | app.services.executor:stop_execution:203 - Stopping execution
+2025-08-10 09:38:37 | INFO     | app.core.browser:stop:54 - Browser session stopped
+2025-08-10 09:38:40 | INFO     | app.services.executor:start_execution:30 - Starting execution of task list: 5ad88de5-17ee-40f3-9ad7-56f1a6cfb0ac
+2025-08-10 09:38:40 | WARNING  | app.services.executor:start_execution:27 - Execution already in progress
+2025-08-10 09:38:40 | ERROR    | app.core.browser:start:40 - Failed to start browser: 
+2025-08-10 09:38:40 | ERROR    | app.services.executor:start_execution:61 - Error starting execution: Failed to start browser
+2025-08-10 09:38:46 | WARNING  | app.services.executor:start_execution:27 - Execution already in progress
+2025-08-10 09:38:46 | WARNING  | app.services.executor:start_execution:27 - Execution already in progress
+2025-08-10 09:38:52 | WARNING  | app.services.executor:start_execution:27 - Execution already in progress
+2025-08-10 09:38:52 | WARNING  | app.services.executor:start_execution:27 - Execution already in progress
+2025-08-10 09:40:47 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:41:07 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:41:20 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:41:20 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:41:26 | INFO     | app.core.browser:load_cookies:63 - Loaded 11 cookies
+2025-08-10 09:41:28 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: Like 3 posts from my feed...
+2025-08-10 09:41:28 | INFO     | app.services.task_planner:apply_rules_to_tasks:103 - Applying 5 rules to 1 tasks
+2025-08-10 09:41:28 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 09:41:28 | INFO     | app.services.logger:log_task_creation:40 - Task list created: 957c3858-b6cc-458c-bc39-0bc39eac5a86 with 1 tasks from prompt: Like 3 posts from my feed...
+2025-08-10 09:41:30 | INFO     | app.services.task_planner:confirm_task_list:79 - Task list 957c3858-b6cc-458c-bc39-0bc39eac5a86 confirmed
+2025-08-10 09:41:46 | INFO     | app.services.executor:stop_execution:203 - Stopping execution
+2025-08-10 09:41:46 | INFO     | app.core.browser:stop:54 - Browser session stopped
+2025-08-10 09:41:49 | INFO     | app.services.executor:start_execution:30 - Starting execution of task list: 957c3858-b6cc-458c-bc39-0bc39eac5a86
+2025-08-10 09:41:49 | ERROR    | app.core.browser:start:40 - Failed to start browser: 
+2025-08-10 09:41:49 | ERROR    | app.services.executor:start_execution:61 - Error starting execution: Failed to start browser
+2025-08-10 09:41:49 | WARNING  | app.services.executor:start_execution:27 - Execution already in progress
+2025-08-10 09:44:14 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:45:08 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:45:13 | INFO     | app.core.browser:load_cookies:97 - Loaded 11 cookies
+2025-08-10 09:45:14 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: Like 3 posts from my feed...
+2025-08-10 09:45:14 | INFO     | app.services.task_planner:apply_rules_to_tasks:103 - Applying 5 rules to 1 tasks
+2025-08-10 09:45:14 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 09:45:14 | INFO     | app.services.logger:log_task_creation:40 - Task list created: ea930f15-385e-4e6a-80f7-8d827035b1ec with 1 tasks from prompt: Like 3 posts from my feed...
+2025-08-10 09:45:16 | INFO     | app.services.task_planner:confirm_task_list:79 - Task list ea930f15-385e-4e6a-80f7-8d827035b1ec confirmed
+2025-08-10 09:45:51 | INFO     | app.services.executor:stop_execution:210 - Stopping execution
+2025-08-10 09:45:51 | INFO     | app.core.browser:stop:88 - Browser session stopped
+2025-08-10 09:45:53 | INFO     | app.services.executor:start_execution:30 - Starting execution of task list: ea930f15-385e-4e6a-80f7-8d827035b1ec
+2025-08-10 09:45:53 | INFO     | app.services.executor:start_execution:40 - Attempting to start browser...
+2025-08-10 09:45:53 | INFO     | app.core.browser:start:20 - Starting browser session...
+2025-08-10 09:45:53 | INFO     | app.core.browser:start:25 - Browser headless mode: True
+2025-08-10 09:45:53 | INFO     | app.core.browser:start:26 - Browser timeout: 30000ms
+2025-08-10 09:45:53 | INFO     | app.core.browser:start:28 - Initializing Playwright...
+2025-08-10 09:45:53 | WARNING  | app.services.executor:start_execution:27 - Execution already in progress
+2025-08-10 09:45:53 | ERROR    | app.core.browser:start:70 - Failed to start browser: 
+2025-08-10 09:45:53 | ERROR    | app.core.browser:start:71 - Error type: NotImplementedError
+2025-08-10 09:45:53 | ERROR    | app.core.browser:start:72 - Error details: 
+2025-08-10 09:45:53 | ERROR    | app.core.browser:start:74 - Full traceback: Traceback (most recent call last):
+  File "d:\Python_Projects\Social_Agent\app\core\browser.py", line 29, in start
+    self.playwright = await async_playwright().start()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\matho\AppData\Roaming\Python\Python313\site-packages\playwright\async_api\_context_manager.py", line 51, in start
+    return await self.__aenter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\matho\AppData\Roaming\Python\Python313\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\matho\AppData\Roaming\Python\Python313\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\Python313\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        stderr=stderr, **kwds)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\asyncio\base_events.py", line 1787, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        protocol, popen_args, False, stdin, stdout, stderr,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        bufsize, **kwargs)
+        ^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\asyncio\base_events.py", line 534, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+
+2025-08-10 09:45:53 | ERROR    | app.services.executor:start_execution:43 - Browser failed to start
+2025-08-10 09:45:53 | ERROR    | app.services.executor:start_execution:65 - Error starting execution: Browser failed to start - check logs for details
+2025-08-10 09:45:53 | ERROR    | app.services.executor:start_execution:66 - Error type: Exception
+2025-08-10 09:45:53 | ERROR    | app.services.executor:start_execution:68 - Full traceback: Traceback (most recent call last):
+  File "d:\Python_Projects\Social_Agent\app\services\executor.py", line 44, in start_execution
+    raise Exception("Browser failed to start - check logs for details")
+Exception: Browser failed to start - check logs for details
+
+2025-08-10 09:48:03 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:48:09 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:48:16 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:48:16 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:48:23 | INFO     | app.core.browser:load_cookies:97 - Loaded 11 cookies
+2025-08-10 09:48:24 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: Like 3 posts from my feed...
+2025-08-10 09:48:24 | INFO     | app.services.task_planner:apply_rules_to_tasks:103 - Applying 5 rules to 1 tasks
+2025-08-10 09:48:24 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 09:48:24 | INFO     | app.services.logger:log_task_creation:40 - Task list created: 0d8a0d29-74b7-422d-80ff-1d806ad1c634 with 1 tasks from prompt: Like 3 posts from my feed...
+2025-08-10 09:48:27 | INFO     | app.services.task_planner:confirm_task_list:79 - Task list 0d8a0d29-74b7-422d-80ff-1d806ad1c634 confirmed
+2025-08-10 09:49:01 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:49:12 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:49:12 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 09:49:18 | INFO     | app.core.browser:load_cookies:97 - Loaded 11 cookies
+2025-08-10 09:49:20 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: Like 3 posts from my feed...
+2025-08-10 09:49:20 | INFO     | app.services.task_planner:apply_rules_to_tasks:103 - Applying 5 rules to 1 tasks
+2025-08-10 09:49:20 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 09:49:20 | INFO     | app.services.logger:log_task_creation:40 - Task list created: 020aca54-eb0b-445a-81e2-2b8868f61710 with 1 tasks from prompt: Like 3 posts from my feed...
+2025-08-10 09:49:22 | INFO     | app.services.task_planner:confirm_task_list:79 - Task list 020aca54-eb0b-445a-81e2-2b8868f61710 confirmed
+2025-08-10 09:49:45 | INFO     | app.services.executor:stop_execution:210 - Stopping execution
+2025-08-10 09:49:45 | INFO     | app.core.browser:stop:88 - Browser session stopped
+2025-08-10 09:49:46 | INFO     | app.services.executor:start_execution:30 - Starting execution of task list: 020aca54-eb0b-445a-81e2-2b8868f61710
+2025-08-10 09:49:46 | INFO     | app.services.executor:start_execution:40 - Attempting to start browser...
+2025-08-10 09:49:46 | INFO     | app.core.browser:start:20 - Starting browser session...
+2025-08-10 09:49:46 | INFO     | app.core.browser:start:25 - Browser headless mode: True
+2025-08-10 09:49:46 | INFO     | app.core.browser:start:26 - Browser timeout: 30000ms
+2025-08-10 09:49:46 | INFO     | app.core.browser:start:28 - Initializing Playwright...
+2025-08-10 09:49:46 | ERROR    | app.core.browser:start:70 - Failed to start browser: 
+2025-08-10 09:49:46 | ERROR    | app.core.browser:start:71 - Error type: NotImplementedError
+2025-08-10 09:49:46 | ERROR    | app.core.browser:start:72 - Error details: 
+2025-08-10 09:49:46 | ERROR    | app.core.browser:start:74 - Full traceback: Traceback (most recent call last):
+  File "d:\Python_Projects\Social_Agent\app\core\browser.py", line 29, in start
+    self.playwright = await async_playwright().start()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\matho\AppData\Roaming\Python\Python313\site-packages\playwright\async_api\_context_manager.py", line 51, in start
+    return await self.__aenter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\matho\AppData\Roaming\Python\Python313\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\matho\AppData\Roaming\Python\Python313\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "C:\Python313\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        stderr=stderr, **kwds)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\asyncio\base_events.py", line 1787, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        protocol, popen_args, False, stdin, stdout, stderr,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        bufsize, **kwargs)
+        ^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\asyncio\base_events.py", line 534, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+
+2025-08-10 09:49:46 | ERROR    | app.services.executor:start_execution:43 - Browser failed to start
+2025-08-10 09:49:46 | ERROR    | app.services.executor:start_execution:65 - Error starting execution: Browser failed to start - check logs for details
+2025-08-10 09:49:46 | ERROR    | app.services.executor:start_execution:66 - Error type: Exception
+2025-08-10 09:49:46 | ERROR    | app.services.executor:start_execution:68 - Full traceback: Traceback (most recent call last):
+  File "d:\Python_Projects\Social_Agent\app\services\executor.py", line 44, in start_execution
+    raise Exception("Browser failed to start - check logs for details")
+Exception: Browser failed to start - check logs for details
+
+2025-08-10 09:49:46 | WARNING  | app.services.executor:start_execution:27 - Execution already in progress
+2025-08-10 09:49:50 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 09:52:30 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 10:38:34 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 10:38:35 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 10:38:42 | INFO     | app.core.browser:load_cookies:144 - Loaded 11 cookies
+2025-08-10 10:38:43 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: Like 3 posts from my feed...
+2025-08-10 10:38:43 | INFO     | app.services.task_planner:apply_rules_to_tasks:103 - Applying 5 rules to 1 tasks
+2025-08-10 10:38:43 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 10:38:43 | INFO     | app.services.logger:log_task_creation:40 - Task list created: 2f26d6a9-0347-4223-ba03-64da66c7544c with 1 tasks from prompt: Like 3 posts from my feed...
+2025-08-10 10:38:45 | INFO     | app.services.task_planner:confirm_task_list:79 - Task list 2f26d6a9-0347-4223-ba03-64da66c7544c confirmed
+2025-08-10 10:38:55 | INFO     | app.services.executor:stop_execution:214 - Stopping execution
+2025-08-10 10:38:55 | ERROR    | app.core.browser:stop:138 - Error stopping browser: 'NoneType' object has no attribute 'stop'
+2025-08-10 10:38:56 | INFO     | app.services.executor:start_execution:34 - Starting execution of task list: 2f26d6a9-0347-4223-ba03-64da66c7544c
+2025-08-10 10:38:56 | INFO     | app.services.executor:start_execution:44 - Attempting to start browser...
+2025-08-10 10:38:56 | INFO     | app.core.browser:start:25 - Starting browser session...
+2025-08-10 10:38:56 | INFO     | app.core.browser:start:26 - Browser headless mode: True
+2025-08-10 10:38:56 | INFO     | app.core.browser:start:27 - Browser timeout: 30000ms
+2025-08-10 10:38:56 | INFO     | app.core.browser:start:34 - Attempting to start Playwright with default method...
+2025-08-10 10:38:56 | WARNING  | app.services.executor:start_execution:31 - Execution already in progress
+2025-08-10 10:38:56 | WARNING  | app.core.browser:start:39 - Default Playwright startup failed: 
+2025-08-10 10:38:56 | INFO     | app.core.browser:start:44 - Attempting to start Playwright with explicit driver path...
+2025-08-10 10:38:56 | INFO     | app.core.browser:start:54 - Found Playwright driver at: C:\Users\matho\AppData\Local\ms-playwright
+2025-08-10 10:38:56 | WARNING  | app.core.browser:start:62 - Explicit driver path method also failed: 
+2025-08-10 10:38:56 | INFO     | app.core.browser:start:67 - Attempting to start Playwright with environment override...
+2025-08-10 10:38:56 | WARNING  | app.core.browser:start:76 - Environment override method also failed: 
+2025-08-10 10:38:56 | ERROR    | app.core.browser:start:117 - Failed to start browser: All Playwright startup methods failed
+2025-08-10 10:38:56 | ERROR    | app.core.browser:start:118 - Error type: Exception
+2025-08-10 10:38:56 | ERROR    | app.core.browser:start:119 - Error details: All Playwright startup methods failed
+2025-08-10 10:38:56 | ERROR    | app.core.browser:start:121 - Full traceback: Traceback (most recent call last):
+  File "D:\Python_Projects\Social_Agent\app\core\browser.py", line 79, in start
+    raise Exception("All Playwright startup methods failed")
+Exception: All Playwright startup methods failed
+
+2025-08-10 10:38:56 | ERROR    | app.services.executor:start_execution:47 - Browser failed to start
+2025-08-10 10:38:56 | ERROR    | app.services.executor:start_execution:69 - Error starting execution: Browser failed to start - check logs for details
+2025-08-10 10:38:56 | ERROR    | app.services.executor:start_execution:70 - Error type: Exception
+2025-08-10 10:38:56 | ERROR    | app.services.executor:start_execution:72 - Full traceback: Traceback (most recent call last):
+  File "D:\Python_Projects\Social_Agent\app\services\executor.py", line 48, in start_execution
+    raise Exception("Browser failed to start - check logs for details")
+Exception: Browser failed to start - check logs for details
+
+2025-08-10 10:43:21 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 10:44:01 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 10:44:01 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 10:44:01 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 10:44:09 | INFO     | app.core.browser:load_cookies:144 - Loaded 11 cookies
+2025-08-10 10:44:10 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: Like 3 posts from my feed...
+2025-08-10 10:44:10 | INFO     | app.services.task_planner:apply_rules_to_tasks:105 - Applying 5 rules to 1 tasks
+2025-08-10 10:44:10 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 10:44:10 | INFO     | app.services.logger:log_task_creation:40 - Task list created: 8896780d-0a47-40b7-8289-2013091b4b2a with 1 tasks from prompt: Like 3 posts from my feed...
+2025-08-10 10:44:13 | INFO     | app.services.task_planner:confirm_task_list:81 - Task list 8896780d-0a47-40b7-8289-2013091b4b2a confirmed
+2025-08-10 10:44:30 | INFO     | app.services.executor:stop_execution:214 - Stopping execution
+2025-08-10 10:44:30 | ERROR    | app.core.browser:stop:138 - Error stopping browser: 'NoneType' object has no attribute 'stop'
+2025-08-10 10:44:31 | INFO     | app.services.executor:start_execution:34 - Starting execution of task list: 8896780d-0a47-40b7-8289-2013091b4b2a
+2025-08-10 10:44:31 | INFO     | app.services.executor:start_execution:44 - Attempting to start browser...
+2025-08-10 10:44:31 | INFO     | app.core.browser:start:25 - Starting browser session...
+2025-08-10 10:44:31 | INFO     | app.core.browser:start:26 - Browser headless mode: True
+2025-08-10 10:44:31 | INFO     | app.core.browser:start:27 - Browser timeout: 30000ms
+2025-08-10 10:44:31 | INFO     | app.core.browser:start:34 - Attempting to start Playwright with default method...
+2025-08-10 10:44:31 | WARNING  | app.services.executor:start_execution:31 - Execution already in progress
+2025-08-10 10:44:31 | WARNING  | app.core.browser:start:39 - Default Playwright startup failed: 
+2025-08-10 10:44:31 | INFO     | app.core.browser:start:44 - Attempting to start Playwright with explicit driver path...
+2025-08-10 10:44:31 | INFO     | app.core.browser:start:54 - Found Playwright driver at: C:\Users\matho\AppData\Local\ms-playwright
+2025-08-10 10:44:31 | WARNING  | app.core.browser:start:62 - Explicit driver path method also failed: 
+2025-08-10 10:44:31 | INFO     | app.core.browser:start:67 - Attempting to start Playwright with environment override...
+2025-08-10 10:44:31 | WARNING  | app.core.browser:start:76 - Environment override method also failed: 
+2025-08-10 10:44:31 | ERROR    | app.core.browser:start:117 - Failed to start browser: All Playwright startup methods failed
+2025-08-10 10:44:31 | ERROR    | app.core.browser:start:118 - Error type: Exception
+2025-08-10 10:44:31 | ERROR    | app.core.browser:start:119 - Error details: All Playwright startup methods failed
+2025-08-10 10:44:31 | ERROR    | app.core.browser:start:121 - Full traceback: Traceback (most recent call last):
+  File "D:\Python_Projects\Social_Agent\app\core\browser.py", line 79, in start
+    raise Exception("All Playwright startup methods failed")
+Exception: All Playwright startup methods failed
+
+2025-08-10 10:44:31 | ERROR    | app.services.executor:start_execution:47 - Browser failed to start
+2025-08-10 10:44:31 | ERROR    | app.services.executor:start_execution:69 - Error starting execution: Browser failed to start - check logs for details
+2025-08-10 10:44:31 | ERROR    | app.services.executor:start_execution:70 - Error type: Exception
+2025-08-10 10:44:31 | ERROR    | app.services.executor:start_execution:72 - Full traceback: Traceback (most recent call last):
+  File "D:\Python_Projects\Social_Agent\app\services\executor.py", line 48, in start_execution
+    raise Exception("Browser failed to start - check logs for details")
+Exception: Browser failed to start - check logs for details
+
+2025-08-10 10:45:48 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 10:45:48 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 10:45:52 | INFO     | app.core.browser:load_cookies:144 - Loaded 11 cookies
+2025-08-10 10:45:54 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: Like 3 posts from my feed...
+2025-08-10 10:45:54 | INFO     | app.services.task_planner:apply_rules_to_tasks:105 - Applying 5 rules to 1 tasks
+2025-08-10 10:45:54 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 10:45:54 | INFO     | app.services.logger:log_task_creation:40 - Task list created: 6e176647-f9f1-4c18-8d65-63159fb1d8b9 with 1 tasks from prompt: Like 3 posts from my feed...
+2025-08-10 10:45:56 | INFO     | app.services.task_planner:confirm_task_list:81 - Task list 6e176647-f9f1-4c18-8d65-63159fb1d8b9 confirmed
+2025-08-10 10:45:59 | INFO     | app.services.executor:stop_execution:214 - Stopping execution
+2025-08-10 10:45:59 | ERROR    | app.core.browser:stop:138 - Error stopping browser: 'NoneType' object has no attribute 'stop'
+2025-08-10 10:46:00 | INFO     | app.services.executor:start_execution:34 - Starting execution of task list: 6e176647-f9f1-4c18-8d65-63159fb1d8b9
+2025-08-10 10:46:00 | INFO     | app.services.executor:start_execution:44 - Attempting to start browser...
+2025-08-10 10:46:00 | INFO     | app.core.browser:start:25 - Starting browser session...
+2025-08-10 10:46:00 | INFO     | app.core.browser:start:26 - Browser headless mode: True
+2025-08-10 10:46:00 | INFO     | app.core.browser:start:27 - Browser timeout: 30000ms
+2025-08-10 10:46:00 | INFO     | app.core.browser:start:34 - Attempting to start Playwright with default method...
+2025-08-10 10:46:00 | WARNING  | app.services.executor:start_execution:31 - Execution already in progress
+2025-08-10 10:46:00 | WARNING  | app.core.browser:start:39 - Default Playwright startup failed: 
+2025-08-10 10:46:00 | INFO     | app.core.browser:start:44 - Attempting to start Playwright with explicit driver path...
+2025-08-10 10:46:00 | INFO     | app.core.browser:start:54 - Found Playwright driver at: C:\Users\matho\AppData\Local\ms-playwright
+2025-08-10 10:46:00 | WARNING  | app.core.browser:start:62 - Explicit driver path method also failed: 
+2025-08-10 10:46:00 | INFO     | app.core.browser:start:67 - Attempting to start Playwright with environment override...
+2025-08-10 10:46:00 | WARNING  | app.core.browser:start:76 - Environment override method also failed: 
+2025-08-10 10:46:00 | ERROR    | app.core.browser:start:117 - Failed to start browser: All Playwright startup methods failed
+2025-08-10 10:46:00 | ERROR    | app.core.browser:start:118 - Error type: Exception
+2025-08-10 10:46:00 | ERROR    | app.core.browser:start:119 - Error details: All Playwright startup methods failed
+2025-08-10 10:46:00 | ERROR    | app.core.browser:start:121 - Full traceback: Traceback (most recent call last):
+  File "D:\Python_Projects\Social_Agent\app\core\browser.py", line 79, in start
+    raise Exception("All Playwright startup methods failed")
+Exception: All Playwright startup methods failed
+
+2025-08-10 10:46:00 | ERROR    | app.services.executor:start_execution:47 - Browser failed to start
+2025-08-10 10:46:00 | ERROR    | app.services.executor:start_execution:69 - Error starting execution: Browser failed to start - check logs for details
+2025-08-10 10:46:00 | ERROR    | app.services.executor:start_execution:70 - Error type: Exception
+2025-08-10 10:46:00 | ERROR    | app.services.executor:start_execution:72 - Full traceback: Traceback (most recent call last):
+  File "D:\Python_Projects\Social_Agent\app\services\executor.py", line 48, in start_execution
+    raise Exception("Browser failed to start - check logs for details")
+Exception: Browser failed to start - check logs for details
+
+2025-08-10 10:56:29 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 10:56:29 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 10:56:34 | INFO     | app.core.browser:load_cookies:144 - Loaded 11 cookies
+2025-08-10 10:56:38 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: Like 3 posts from my feed...
+2025-08-10 10:56:38 | INFO     | app.services.task_planner:apply_rules_to_tasks:105 - Applying 5 rules to 1 tasks
+2025-08-10 10:56:38 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 10:56:38 | INFO     | app.services.logger:log_task_creation:40 - Task list created: 561ea3ee-e648-4256-9bc4-61dc6f7564d3 with 1 tasks from prompt: Like 3 posts from my feed...
+2025-08-10 10:56:40 | INFO     | app.services.task_planner:confirm_task_list:81 - Task list 561ea3ee-e648-4256-9bc4-61dc6f7564d3 confirmed
+2025-08-10 10:56:44 | INFO     | app.services.executor:stop_execution:214 - Stopping execution
+2025-08-10 10:56:44 | ERROR    | app.core.browser:stop:138 - Error stopping browser: 'NoneType' object has no attribute 'stop'
+2025-08-10 10:56:45 | INFO     | app.services.executor:start_execution:34 - Starting execution of task list: 561ea3ee-e648-4256-9bc4-61dc6f7564d3
+2025-08-10 10:56:45 | INFO     | app.services.executor:start_execution:44 - Attempting to start browser...
+2025-08-10 10:56:45 | INFO     | app.core.browser:start:25 - Starting browser session...
+2025-08-10 10:56:45 | INFO     | app.core.browser:start:26 - Browser headless mode: True
+2025-08-10 10:56:45 | INFO     | app.core.browser:start:27 - Browser timeout: 30000ms
+2025-08-10 10:56:45 | INFO     | app.core.browser:start:34 - Attempting to start Playwright with default method...
+2025-08-10 10:56:45 | WARNING  | app.core.browser:start:39 - Default Playwright startup failed: 
+2025-08-10 10:56:45 | INFO     | app.core.browser:start:44 - Attempting to start Playwright with explicit driver path...
+2025-08-10 10:56:45 | INFO     | app.core.browser:start:54 - Found Playwright driver at: C:\Users\matho\AppData\Local\ms-playwright
+2025-08-10 10:56:45 | WARNING  | app.core.browser:start:62 - Explicit driver path method also failed: 
+2025-08-10 10:56:45 | INFO     | app.core.browser:start:67 - Attempting to start Playwright with environment override...
+2025-08-10 10:56:45 | WARNING  | app.core.browser:start:76 - Environment override method also failed: 
+2025-08-10 10:56:45 | ERROR    | app.core.browser:start:117 - Failed to start browser: All Playwright startup methods failed
+2025-08-10 10:56:45 | ERROR    | app.core.browser:start:118 - Error type: Exception
+2025-08-10 10:56:45 | ERROR    | app.core.browser:start:119 - Error details: All Playwright startup methods failed
+2025-08-10 10:56:45 | ERROR    | app.core.browser:start:121 - Full traceback: Traceback (most recent call last):
+  File "D:\Python_Projects\Social_Agent\app\core\browser.py", line 79, in start
+    raise Exception("All Playwright startup methods failed")
+Exception: All Playwright startup methods failed
+
+2025-08-10 10:56:45 | ERROR    | app.services.executor:start_execution:47 - Browser failed to start
+2025-08-10 10:56:45 | ERROR    | app.services.executor:start_execution:69 - Error starting execution: Browser failed to start - check logs for details
+2025-08-10 10:56:45 | ERROR    | app.services.executor:start_execution:70 - Error type: Exception
+2025-08-10 10:56:45 | ERROR    | app.services.executor:start_execution:72 - Full traceback: Traceback (most recent call last):
+  File "D:\Python_Projects\Social_Agent\app\services\executor.py", line 48, in start_execution
+    raise Exception("Browser failed to start - check logs for details")
+Exception: Browser failed to start - check logs for details
+
+2025-08-10 10:56:45 | WARNING  | app.services.executor:start_execution:31 - Execution already in progress
+2025-08-10 11:01:02 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 11:01:09 | INFO     | app.core.browser:load_cookies:144 - Loaded 11 cookies
+2025-08-10 11:01:09 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 11:01:10 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: Like 3 posts from my feed...
+2025-08-10 11:01:10 | INFO     | app.services.task_planner:apply_rules_to_tasks:105 - Applying 5 rules to 1 tasks
+2025-08-10 11:01:10 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 11:01:10 | INFO     | app.services.logger:log_task_creation:40 - Task list created: e1f77563-fc1e-481e-a909-2e5c4031273b with 1 tasks from prompt: Like 3 posts from my feed...
+2025-08-10 11:01:16 | INFO     | app.services.task_planner:confirm_task_list:81 - Task list e1f77563-fc1e-481e-a909-2e5c4031273b confirmed
+2025-08-10 11:04:52 | INFO     | app.api.websocket:disconnect:23 - WebSocket disconnected. Total connections: 0
+2025-08-10 11:04:52 | INFO     | app.api.websocket:connect:17 - WebSocket connected. Total connections: 1
+2025-08-10 11:04:58 | INFO     | app.core.browser:load_cookies:144 - Loaded 11 cookies
+2025-08-10 11:05:00 | INFO     | app.services.task_planner:create_task_list:21 - Planning tasks for prompt: Like 3 posts from my feed...
+2025-08-10 11:05:00 | INFO     | app.services.task_planner:apply_rules_to_tasks:105 - Applying 5 rules to 1 tasks
+2025-08-10 11:05:00 | INFO     | app.services.task_planner:create_task_list:58 - Created task list with 1 tasks
+2025-08-10 11:05:00 | INFO     | app.services.logger:log_task_creation:40 - Task list created: ad06b475-075e-4cd3-b4bd-960d33cce877 with 1 tasks from prompt: Like 3 posts from my feed...
+2025-08-10 11:05:02 | INFO     | app.services.task_planner:confirm_task_list:81 - Task list ad06b475-075e-4cd3-b4bd-960d33cce877 confirmed

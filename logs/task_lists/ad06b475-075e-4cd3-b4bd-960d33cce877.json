@@ -1,0 +1,27 @@
+{
+    "id": "ad06b475-075e-4cd3-b4bd-960d33cce877",
+    "tasks": [
+        {
+            "id": "5db5e09e-77b8-48a0-a25b-cbbe71e1052e",
+            "type": "like",
+            "description": "Like or react to 3 piece(s) of content",
+            "content": null,
+            "platform": "general",
+            "status": "pending",
+            "created_at": "2025-08-10 11:05:00.888966",
+            "started_at": null,
+            "completed_at": null,
+            "error_message": null,
+            "metadata": {
+                "count": 3,
+                "source": "feed"
+            }
+        }
+    ],
+    "estimated_duration": 1,
+    "platforms": [
+        "general"
+    ],
+    "created_at": "2025-08-10 11:05:00.888996",
+    "confirmed": true
+}
